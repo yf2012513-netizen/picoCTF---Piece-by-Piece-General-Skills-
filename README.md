@@ -7,7 +7,7 @@ bash
     # 1. Combine the split files into one ZIP file / 分割ファイルを1つのZIPに結合
     ctf-player@pico-chall$ cat part_* > flag.zip
     
-    # 2. Unzip the archive (Password: supersecret) / パスワード「supersecret」で解凍
+    # 2. Unzip the archive (Password found in instructions.txt: supersecret) / パスワード「supersecret」で解凍
     ctf-player@pico-chall$ unzip flag.zip
     Archive:  flag.zip
     [flag.zip] flag.txt password: 
@@ -26,12 +26,12 @@ bash
 
 ### English
 
-1.  **Combine**: Used the `cat` command with a wildcard (`part_*`) and redirection (`>`) to efficiently merge all five split files into a single `flag.zip`.
-2.  **Extract**: Used `unzip` and entered the password `supersecret` to extract `flag.txt`.
-3.  **Get Flag**: Read `flag.txt` using `cat` to obtain the final flag.
+1.  **Combine**: Merged the five split files in the home directory into a single `flag.zip` using the `cat` command with a wildcard (`part_*`) and redirection (`>`).
+2.  **Extract**: Extracted `flag.txt` using the `unzip` command. The password `supersecret` was obtained from the static hint provided in the challenge's `instructions.txt`.
+3.  **Get Flag**: Displayed the contents of `flag.txt` using `cat` to successfully retrieve the flag.
 
 ### 日本語
 
-1.  **結合**: `cat part_* > flag.zip` を実行し、ワイルドカード（`*`）とリダイレクト（`>`）を使って5つの分割ファイルを一瞬で1つのZIPファイルにまとめました。
-2.  **解凍**: `unzip` コマンドを実行し、指定されたパスワード `supersecret` を入力して `flag.txt` を抽出しました。
-3.  **獲得**: `cat flag.txt` で中身を表示し、フラグを獲得しました。
+1.  **結合**: ホームディレクトリに散らばる5つの分割ファイルを、`cat part_* > flag.zip` を用いて1つのZIPファイルにまとめました。
+2.  **解凍**: `unzip` コマンドを実行し、問題の `instructions.txt` に記載されていた固定パスワード `supersecret` を入力して `flag.txt` を解凍しました。
+3.  **獲得**: `cat flag.txt` を実行して、無事にフラグを獲得しました。
